@@ -1,0 +1,124 @@
+.wrap {
+  height: calc(100vh - 36px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 6px 10px;
+}
+
+.logoCircle {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: #e6f4f4;
+  color: var(--teal);
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+}
+
+.brandName {
+  font-weight: 900;
+  color: var(--teal);
+}
+.logoImg {
+  height: 65px;
+  object-fit: contain;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.navItem {
+  display: grid;
+  grid-template-columns: 22px 1fr;
+  align-items: center;
+  gap: 10px;
+
+  padding: 12px 14px;
+  border: 0;
+  background: transparent;
+  border-radius: 14px;
+  cursor: pointer;
+
+  color: #475569;
+  font-weight: 700;
+  transition: background 0.15s ease, transform 0.15s ease, color 0.15s ease;
+}
+
+.navItem:hover {
+  background: rgba(15, 122, 122, 0.08);
+  transform: translateY(-1px);
+}
+
+.navIcon {
+  opacity: 0.9;
+}
+
+.navText {
+  text-align: left;
+}
+
+.active {
+  background: var(--teal);
+  color: white;
+}
+
+.active .navIcon {
+  color: white;
+  opacity: 1;
+}
+.active:hover{
+    color: var(--teal);
+}
+
+.spacer {
+  flex: 1;
+}
+
+.aiCard {
+  padding: 16px;
+}
+
+.aiTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.aiTitle {
+  font-weight: 900;
+}
+
+.aiIcon {
+  color: var(--teal);
+}
+
+.aiText {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.aiBtn {
+  margin-top: 12px;
+  width: 100%;
+  border: 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--teal);
+  color: white;
+  cursor: pointer;
+  font-weight: 800;
+}

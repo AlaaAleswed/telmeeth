@@ -1,0 +1,69 @@
+.page{
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px; 
+  gap: 18px;
+  align-items: start;
+}
+
+.mainGrid{
+  display: grid;
+  gap: 18px;
+  align-items: stretch;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  grid-template-areas:
+    "hero hero attendance"
+    "stats stats stats"
+    "chart chart progress"
+    "assign assign assign";
+}
+
+.areaHero{ grid-area: hero; }
+.areaAttendance{ grid-area: attendance; }
+.areaStats{ grid-area: stats; }
+.areaChart{ grid-area: chart; }
+.areaProgress{ grid-area: progress; }
+.areaAssignments{ grid-area: assign; }
+
+.areaAttendance,
+.areaProgress{
+  height: 100%;
+}
+
+.hero { height: 190px; }             
+.chart { height: 320px; }             
+
+.areaHero { align-self: stretch; }
+.areaChart { height: 320px; }
+
+.statsRow{
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.rightRail{
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+@media (max-width: 1200px){
+  .page{
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 768px){
+  .mainGrid{
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "hero"
+      "attendance"
+      "stats"
+      "chart"
+      "progress"
+      "assign";
+  }
+  .statsRow{ grid-template-columns: 1fr; }
+  .areaHero, .areaChart{ height: auto; }
+}

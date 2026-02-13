@@ -1,0 +1,65 @@
+.card {
+  padding: 16px;
+  height: 100%;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title {
+  font-weight: 900;
+}
+
+.more {
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  border: 0;
+  background: rgba(15, 23, 42, 0.06);
+  cursor: pointer;
+}
+
+.list {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.name {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.score {
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.bar {
+  height: 10px;
+  background: #eef2f7;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.orange { background: var(--orange); }
+.teal { background: var(--teal); }

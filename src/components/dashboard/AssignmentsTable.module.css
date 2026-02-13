@@ -1,0 +1,124 @@
+.card {
+  padding: 16px;
+  height: 100%;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-weight: 900;
+}
+
+.more {
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  border: 0;
+  background: rgba(15, 23, 42, 0.06);
+  cursor: pointer;
+}
+
+.table {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1.5fr 0.9fr 0.8fr 1.2fr 0.8fr;
+  gap: 10px;
+  align-items: center;
+  padding: 12px 12px;
+  border-radius: 14px;
+  background: rgba(15, 23, 42, 0.03);
+}
+
+.head {
+  background: transparent;
+  padding: 0 12px 6px 12px;
+  color: var(--muted);
+  font-weight: 800;
+  font-size: 12px;
+}
+
+.name {
+  font-weight: 800;
+}
+
+.subject {
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.badge {
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  display: inline-block;
+}
+
+.pending {
+  background: rgba(242, 139, 42, 0.14);
+  color: #b45309;
+}
+
+.completed {
+  background: rgba(15, 122, 122, 0.12);
+  color: var(--teal);
+}
+
+.overdue {
+  background: rgba(239, 68, 68, 0.12);
+  color: #b91c1c;
+}
+
+.progressCell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.progressBar {
+  height: 10px;
+  background: #eef2f7;
+  border-radius: 999px;
+  overflow: hidden;
+  flex: 1;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--teal);
+}
+
+.progressText {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 800;
+  width: 40px;
+  text-align: right;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.iconBtn {
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  border: 0;
+  background: white;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+  cursor: pointer;
+}
