@@ -24,17 +24,17 @@ export default function Sidebar() {
   return (
     <div className={styles.wrap}>
       <div className={styles.brand}>
-          <img src={logo} alt="Telmeeth Logo" className={styles.logoImg} />
+        <img src={logo} alt="Telmeeth Logo" className={styles.logoImg} />
       </div>
 
       <nav className={styles.nav}>
-        {nav.map(({ label, Icon, active }) => (
+        {nav.map((item) => (
           <button
-            key={label}
-            className={`${styles.navItem} ${active ? styles.active : ""}`}
+            key={item.label}
+            className={`${styles.navItem} ${item.active ? styles.active : ""}`}
           >
-            <Icon size={18} className={styles.navIcon} />
-            <span className={styles.navText}>{label}</span>
+            <item.Icon size={18} className={styles.navIcon} />
+            <span className={styles.navText}>{item.label}</span>
           </button>
         ))}
       </nav>
